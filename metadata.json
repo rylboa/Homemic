@@ -1,0 +1,6 @@
+{
+  "name": "Mic ke Speaker Bluetooth",
+  "description": "Aplikasi Android Kotlin & Jetpack Compose untuk mengirim suara mikrofon ke speaker Bluetooth menggunakan AudioManager SCO, AudioRecord, dan AudioTrack.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
